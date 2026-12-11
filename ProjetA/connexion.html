@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <link rel="icon" type="image/png" href="icone.png">
+    <link rel="stylesheet" type="text/css" href="connexion.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="connexion-carte">
+        <img src="texte.png" class="logo" alt="Logo de ZedWeb">
+        <h1>Bienvenue sur ZedWeb</h1>
+        <p>Ravi de vous revoir !</p>
+        <form action="connexion.php" method="post">
+            <label for="mail">E-mail</label>
+            <input type="email" 
+                id="mail" 
+                name="mail" 
+                placeholder="Entrer votre adresse mail"
+                required
+                autofocus
+            >
+
+            <label for="password">Mot de passe</label>
+            <input type="password" 
+                id="password" 
+                name="password" 
+                placeholder="🔒Entrer votre mot de passe"
+                minlength="8"
+                required
+            >
+
+            <div class="remember-line">
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember">Se souvenir de moi</label>
+                <a href="#">Mot de passe oublié ?</a>
+            </div>
+
+            <button type="submit">Se connecter</button>
+            <p>ou se connecter avec :</p>
+            <button type="button"><i class="fa-brands fa-google"></i>Google</button>
+            <button type="button"><i class="fa-brands fa-facebook"></i>Facebook</button>
+            <button type="button"><i class="fa-brands fa-apple"></i>Apple</button>
+            <p>Vous n'avez pas de compte ? <a href="#">Créer un compte</a></p>
+        </form>
+    </div>
+
+
+</body>
+</html>

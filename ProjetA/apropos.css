@@ -1,0 +1,659 @@
+    /* =========================
+    RÉGLAGES GÉNÉRAUX
+    ========================= */
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    body {
+        background-color: white;
+        color: black;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
+
+
+    /* =========================
+    TEXTES
+    ========================= */
+
+    h1 {
+        color: blue;
+        font-family: Verdana, sans-serif;
+        text-align: left;
+        font-size: clamp(19px, 5vw, 40px);
+        overflow-wrap: break-word;
+    }
+
+    h2,
+    h3 {
+        margin-top: 0;
+        color: blue;
+        font-size: 28px;
+    }
+
+    h4 {
+        color: #ffe066;
+    }
+
+    p {
+        color: black;
+    }
+
+    strong {
+        color: black;
+    }
+
+    hr {
+        border: 2px solid black;
+    }
+
+    a {
+        color: black;
+        text-decoration: none;
+    }
+
+    abbr {
+        text-decoration: none;
+    }
+
+    .nom {
+        color: black;
+    }
+
+    .slogan {
+        color: black;
+    }
+
+    q {
+        quotes: '“' '”' '‘' '’';
+    }
+
+    q::before,
+    q::after {
+        color: black;
+    }
+
+
+    /* =========================
+    HEADER
+    ========================= */
+
+    .tete {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        width: 100%;
+        padding: 15px 30px;
+
+        background-color: white;
+
+        position: relative;
+    }
+
+
+    /* =========================
+    LOGO
+    ========================= */
+
+    .logo {
+        display: flex;
+        align-items: center;
+    }
+
+    img.logo {
+        width: 120px;
+        height: auto;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+    /* =========================
+    MENU PC
+    ========================= */
+
+    .ensemble {
+        background-color: white;
+        padding: 0;
+        margin: 0;
+    }
+
+    .menu {
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+
+        gap: 25px;
+
+        margin: 0;
+        padding: 0;
+    }
+
+    .menu a {
+        color: black;
+        text-decoration: none;
+
+        white-space: nowrap;
+
+        transition: color 0.2s;
+    }
+
+    .menu a:hover {
+        color: blue;
+    }
+
+
+    /* =========================
+    BOUTON MENU MOBILE
+    ========================= */
+
+    .menu-mobile {
+        display: none;
+
+        background: none;
+        border: none;
+
+        color: black;
+
+        font-size: 30px;
+
+        cursor: pointer;
+    }
+
+
+    /* =========================
+    CONNEXION
+    ========================= */
+
+    .connexion {
+        color: black;
+        font-size: 22px;
+
+        margin-left: 20px;
+
+        transition: color 0.2s;
+    }
+
+    .connexion:hover {
+        color: blue;
+    }
+
+
+    /* =========================
+    CONTENU
+    ========================= */
+
+    .enveloppe {
+        width: 100%;
+        max-width: 1000px;
+
+        margin: 30px auto;
+
+        padding: 0 20px;
+    }
+
+
+    /* =========================
+    SECTIONS
+    ========================= */
+
+    section {
+        width: 100%;
+
+        margin-bottom: 20px;
+        padding: 50px;
+
+        background: rgb(237, 237, 239);
+
+        border: 1px solid powderblue;
+
+        border-radius: 35px;
+
+        overflow-wrap: break-word;
+    }
+
+
+    /* =========================
+    TABLEAUX
+    ========================= */
+
+    .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    table {
+        width: 100%;
+        border-spacing: 2px;
+    }
+
+    table,
+    th,
+    td {
+        font-size: 16px;
+        border: 1px solid powderblue;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
+
+    th {
+        color: blue;
+    }
+
+    caption {
+        color: #f9f7f7;
+        margin-bottom: 10px;
+    }
+
+    thead {
+        background: powderblue;
+    }
+
+    tbody tr:nth-child(even) {
+        background: powderblue;
+    }
+
+    th:nth-child(1),
+    td:nth-child(1) {
+        width: 40%;
+    }
+
+    th:nth-child(2),
+    td:nth-child(2),
+    th:nth-child(3),
+    td:nth-child(3),
+    th:nth-child(4),
+    td:nth-child(4) {
+        width: 20%;
+    }
+
+
+    /* =========================
+    VIDÉO
+    ========================= */
+
+    .video-wrapper {
+        position: relative;
+
+        width: 100%;
+
+        padding-bottom: 56.25%;
+
+        height: 0;
+
+        overflow: hidden;
+
+        border: 5px solid blue;
+
+        border-radius: 14px;
+    }
+
+    .video-wrapper iframe {
+        position: absolute;
+
+        width: 100%;
+        height: 100%;
+
+        left: 0;
+        top: 0;
+
+        border: none;
+    }
+
+
+    /* =========================
+    CONTACT
+    ========================= */
+
+    .contact-container {
+        display: flex;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .contact-info {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .reseaux {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .reseaux ul {
+        list-style-type: disc;
+
+        padding-left: 20px;
+
+        display: flex;
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+    .reseaux ul li::marker {
+        color: blue;
+    }
+
+
+    /* =========================
+    FOOTER
+    ========================= */
+
+    .site-footer {
+        text-align: center;
+
+        padding: 10px;
+
+        border-top: 2px solid black;
+
+        color: black;
+
+        margin-top: 5px;
+
+        width: 100%;
+    }
+
+    .footer-reseaux {
+        display: flex;
+
+        justify-content: center;
+
+        gap: 15px;
+
+        margin: 1px 0;
+    }
+
+    .footer-reseaux i {
+        font-size: 24px;
+
+        color: black;
+
+        transition: color 0.2s;
+    }
+
+    .footer-reseaux i:hover {
+        color: blue;
+    }
+
+
+    /* =========================
+    TABLETTE
+    ========================= */
+
+    @media (max-width: 768px) {
+
+        .tete {
+            padding: 15px 20px;
+        }
+
+        h1 {
+            font-size: clamp(24px, 7vw, 35px);
+        }
+
+        h2,
+        h3 {
+            font-size: 24px;
+        }
+
+        section {
+            padding: 25px;
+        }
+
+        .contact-container {
+            flex-direction: column;
+        }
+    }
+
+
+    /* =========================
+    TÉLÉPHONE
+    ========================= */
+
+    @media (max-width: 480px) {
+
+        /* HEADER */
+
+        .tete {
+            flex-direction: row;
+            justify-content: space-between;
+
+            padding: 12px 15px;
+        }
+
+
+        /* LOGO */
+
+        img.logo {
+            width: 100px;
+        }
+
+
+        /* BOUTON ☰ */
+
+        .menu-mobile {
+            display: block;
+
+            order: 3;
+
+            font-size: 30px;
+
+            padding: 5px;
+
+            z-index: 1001;
+        }
+
+
+        /* MENU MOBILE */
+
+        .ensemble {
+            position: absolute;
+
+            top: 100%;
+            left: 0;
+
+            width: 100%;
+
+            background-color: white;
+
+            padding: 10px 20px 20px;
+
+            border-top: 1px solid #ddd;
+
+            z-index: 1000;
+
+            /* Menu fermé */
+            opacity: 0;
+
+            transform: translateY(-15px);
+
+            pointer-events: none;
+
+            /* Animation */
+            transition:
+                opacity 0.3s ease,
+                transform 0.3s ease;
+        }
+
+
+        /* MENU OUVERT */
+
+        .ensemble.ouvert {
+            opacity: 1;
+
+            transform: translateY(0);
+
+            pointer-events: auto;
+        }
+
+
+        /* LIENS */
+
+        .menu {
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: stretch;
+
+            gap: 0;
+
+            width: 100%;
+        }
+
+        .menu a {
+            width: 100%;
+
+            padding: 15px 5px;
+
+            border-bottom: 1px solid #ddd;
+
+            font-size: 16px;
+        }
+
+        .menu a:hover {
+            color: blue;
+        }
+
+
+        /* CONNEXION */
+
+        .connexion {
+            display: block;
+
+            order: 2;
+
+            margin-left: auto;
+            margin-right: 10px;
+
+            font-size: 20px;
+        }
+
+
+        /* CONTENU */
+
+        .enveloppe {
+            width: 100%;
+
+            padding: 0 10px;
+
+            margin: 20px auto;
+        }
+
+
+        /* SECTIONS */
+
+        section {
+            width: 100%;
+
+            padding: 16px;
+
+            border-radius: 25px;
+        }
+
+
+        /* TITRES */
+
+        h1 {
+            font-size: 30px;
+            text-align: center;
+        }
+
+        h2,
+        h3 {
+            font-size: 20px;
+        }
+
+
+        /* TABLEAUX */
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        th,
+        td {
+            padding: 6px;
+            font-size: 10px;
+        }
+
+
+        /* CONTACT */
+
+        .contact-container {
+            flex-direction: column;
+            gap: 20px;
+        }
+
+
+        /* VIDÉO */
+
+        .video-wrapper {
+            border-width: 3px;
+        }
+
+
+        /* FOOTER */
+
+        .site-footer {
+            padding: 10px;
+        }
+
+        .footer-reseaux {
+            flex-wrap: wrap;
+        }
+    }
+
+    ol {
+        list-style-type: numeric ; color: blue;
+    }
+
+    .youtube {
+        color: blue;
+    }
+
+    button[type="submit"]:hover {
+        background-color: blue;
+        border-color: powderblue;
+        transform: translateY(-1px);
+    }
+
+    button[type="submit"] {
+        padding: 5px;
+        margin-bottom: 10px;
+        background-color: powderblue;
+        color: black;
+        border: 1px solid black;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    select {
+        background-color: powderblue;
+        color: black;
+        border: 1px solid black;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.2s;
+        padding: 5px;
+        margin-bottom: auto;
+    }

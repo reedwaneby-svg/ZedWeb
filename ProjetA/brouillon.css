@@ -1,0 +1,11 @@
+button[type="submit"]:hover {
+
+    /* Fond très légèrement bleuté */
+    background-color: powderblue;
+
+    /* Bordure bleue */
+    border-color: blue;
+
+    /* Petit mouvement */
+    transform: translateY(-1px);
+}

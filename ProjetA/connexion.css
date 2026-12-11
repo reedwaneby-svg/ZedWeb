@@ -1,0 +1,486 @@
+/* ============================= */
+/* RÉGLAGES GÉNÉRAUX */
+/* ============================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    /* Fond principal blanc */
+    background-color: white;
+
+    /* Texte général noir */
+    color: black;
+
+    /* Police principale */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    /* La page prend au minimum toute la hauteur de l'écran */
+    min-height: 100vh;
+
+    /* Espacement autour de la page */
+    margin: 0;
+    padding: 50px 20px;
+
+    /* Centre la carte horizontalement et verticalement */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Espacement entre les lignes */
+    line-height: 1.6;
+}
+
+
+/* ============================= */
+/* CARTE DE CONNEXION */
+/* ============================= */
+
+.connexion-carte {
+    /* La carte prend toute la largeur disponible */
+    width: 100%;
+
+    /* Mais ne dépassera jamais 450px */
+    max-width: 450px;
+
+    /* Fond blanc */
+    background-color: white;
+
+    /* Espace intérieur */
+    padding: 40px;
+
+    /* Bordure dans le style de ZedWeb */
+    border: 1px solid powderblue;
+
+    /* Coins arrondis */
+    border-radius: 30px;
+
+    /* Ombre légère */
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ============================= */
+/* LOGO */
+/* ============================= */
+
+.logo {
+    /* Le logo est considéré comme un bloc */
+    display: block;
+
+    /* Taille du logo */
+    width: 100px;
+    height: 50px;
+
+    /* Garde les proportions de l'image */
+    object-fit: contain;
+
+    /* Centre le logo */
+    margin: 0 auto 20px;
+}
+
+
+/* ============================= */
+/* TITRE */
+/* ============================= */
+
+.connexion-carte h1 {
+    /* Bleu de ZedWeb */
+    color: blue;
+
+    /* Centre le titre */
+    text-align: center;
+
+    /* Taille du titre */
+    font-size: 36px;
+
+    /* Supprime les marges inutiles */
+    margin: 0;
+}
+
+
+/* ============================= */
+/* TEXTE SOUS LE TITRE */
+/* ============================= */
+
+.connexion-carte > p {
+    /* Centre le texte */
+    text-align: center;
+
+    /* Texte noir */
+    color: black;
+
+    /* Espacement */
+    margin: 5px 0 30px;
+}
+
+
+/* ============================= */
+/* LABELS */
+/* ============================= */
+
+form > label {
+    /* Chaque label prend toute la largeur */
+    display: block;
+
+    /* Texte noir */
+    color: black;
+
+    /* Taille du texte */
+    font-size: 15px;
+
+    /* Texte légèrement épais */
+    font-weight: 500;
+
+    /* Petit espace sous le label */
+    margin-bottom: 7px;
+}
+
+
+/* ============================= */
+/* CHAMPS EMAIL ET MOT DE PASSE */
+/* ============================= */
+
+input[type="email"],
+input[type="password"] {
+    /* Les champs prennent toute la largeur */
+    width: 100%;
+
+    /* Espace intérieur */
+    padding: 13px 15px;
+
+    /* Espace sous chaque champ */
+    margin-bottom: 20px;
+
+    /* Fond blanc */
+    background-color: white;
+
+    /* Texte noir */
+    color: black;
+
+    /* Bordure powderblue */
+    border: 1px solid powderblue;
+
+    /* Coins arrondis */
+    border-radius: 10px;
+
+    /* Supprime le contour automatique du navigateur */
+    outline: none;
+
+    /* Taille du texte */
+    font-size: 14px;
+
+    /* Animation lors du focus */
+    transition: 0.2s;
+}
+
+
+/* ============================= */
+/* CHAMPS QUAND ON CLIQUE DESSUS */
+/* ============================= */
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+
+    /* La bordure devient bleue */
+    border-color: blue;
+
+    /* Petit effet autour du champ */
+    box-shadow: 0 0 0 2px rgba(0, 0, 255, 0.12);
+}
+
+
+/* ============================= */
+/* PLACEHOLDER */
+/* ============================= */
+
+input::placeholder {
+
+    /* Texte gris pour aider à lire */
+    color: #777;
+}
+
+
+/* ============================= */
+/* SE SOUVENIR + MOT DE PASSE */
+/* ============================= */
+
+.remember-line {
+    /* Place les éléments sur une ligne */
+    display: flex;
+
+    /* Centre verticalement */
+    align-items: center;
+
+    /* Un élément à gauche, l'autre à droite */
+    justify-content: space-between;
+
+    /* Petit espace entre eux */
+    gap: 10px;
+
+    /* Espace sous la ligne */
+    margin-bottom: 25px;
+
+    /* Taille du texte */
+    font-size: 13px;
+}
+
+
+/* ============================= */
+/* CHECKBOX */
+/* ============================= */
+
+.remember-line input[type="checkbox"] {
+
+    /* Checkbox bleue */
+    accent-color: blue;
+
+    /* Curseur en forme de main */
+    cursor: pointer;
+}
+
+
+/* ============================= */
+/* LABEL DE LA CHECKBOX */
+/* ============================= */
+
+.remember-line label {
+
+    /* Texte noir */
+    color: black;
+
+    /* Curseur */
+    cursor: pointer;
+
+    /* Prend l'espace disponible */
+    margin-right: auto;
+}
+
+
+/* ============================= */
+/* LIENS */
+/* ============================= */
+
+a {
+
+    /* Liens bleus */
+    color: blue;
+
+    /* Pas de soulignement */
+    text-decoration: none;
+
+    /* Petite animation */
+    transition: 0.2s;
+}
+
+
+/* Quand on passe la souris */
+a:hover {
+
+    /* Bleu légèrement différent */
+    color: #0000cc;
+
+    /* Soulignement */
+    text-decoration: underline;
+}
+
+
+/* ============================= */
+/* BOUTON PRINCIPAL */
+/* ============================= */
+
+button[type="submit"] {
+
+    /* Le bouton prend toute la largeur */
+    width: 100%;
+
+    /* Espace intérieur */
+    padding: 13px;
+
+    /* Fond bleu */
+    background-color: blue;
+
+    /* Texte blanc */
+    color: white;
+
+    /* Pas de bordure */
+    border: none;
+
+    /* Coins arrondis */
+    border-radius: 10px;
+
+    /* Taille du texte */
+    font-size: 15px;
+
+    /* Texte en gras */
+    font-weight: 700;
+
+    /* Curseur */
+    cursor: pointer;
+
+    /* Animation */
+    transition: 0.2s;
+}
+
+
+/* ============================= */
+/* BOUTON PRINCIPAL AU SURVOL */
+/* ============================= */
+
+button[type="submit"]:hover {
+
+    /* Bleu légèrement plus foncé */
+    background-color: #0000cc;
+
+    /* Le bouton monte légèrement */
+    transform: translateY(-2px);
+
+    /* Ombre bleue */
+    box-shadow: 0 5px 15px rgba(0, 0, 255, 0.2);
+}
+
+
+/* ============================= */
+/* TEXTE "OU SE CONNECTER" */
+/* ============================= */
+
+form > p {
+
+    /* Centre le texte */
+    text-align: center;
+
+    /* Texte noir */
+    color: black;
+
+    /* Taille */
+    font-size: 14px;
+
+    /* Espacement */
+    margin: 22px 0 15px;
+}
+
+
+/* ============================= */
+/* BOUTONS GOOGLE / FACEBOOK */
+/* ============================= */
+
+button[type="button"] {
+
+    /* Largeur complète */
+    width: 100%;
+
+    /* Espacement intérieur */
+    padding: 11px;
+
+    /* Espacement entre les boutons */
+    margin-bottom: 10px;
+
+    /* Fond blanc */
+    background-color: white;
+
+    /* Texte noir */
+    color: black;
+
+    /* Bordure powderblue */
+    border: 1px solid powderblue;
+
+    /* Coins arrondis */
+    border-radius: 10px;
+
+    /* Taille du texte */
+    font-size: 14px;
+
+    /* Curseur */
+    cursor: pointer;
+
+    /* Animation */
+    transition: 0.2s;
+}
+
+
+/* ============================= */
+/* SURVOL DES BOUTONS */
+/* ============================= */
+
+button[type="button"]:hover {
+
+    /* Fond très légèrement bleuté */
+    background-color: powderblue;
+
+    /* Bordure bleue */
+    border-color: blue;
+
+    /* Petit mouvement */
+    transform: translateY(-1px);
+}
+
+
+/* ============================= */
+/* ICÔNES */
+/* ============================= */
+
+button i {
+
+    /* Espace entre l'icône et le texte */
+    margin-right: 8px;
+
+    /* Taille de l'icône */
+    font-size: 16px;
+}
+
+
+/* ============================= */
+/* DERNIER TEXTE */
+/* ============================= */
+
+form > p:last-child {
+
+    /* Espacement supérieur */
+    margin-top: 20px;
+
+    /* Supprime l'espace inférieur */
+    margin-bottom: 0;
+}
+
+
+/* ============================= */
+/* VERSION TÉLÉPHONE */
+/* ============================= */
+
+@media (max-width: 500px) {
+
+    body {
+
+        /* Moins d'espace sur téléphone */
+        padding: 25px 15px;
+    }
+
+    .connexion-carte {
+
+        /* Réduit les espaces */
+        padding: 30px 20px;
+
+        /* Coins légèrement moins arrondis */
+        border-radius: 25px;
+    }
+
+    .logo {
+
+        /* Logo plus petit */
+        width: 75px;
+        height: 75px;
+    }
+
+    .connexion-carte h1 {
+
+        /* Titre plus petit */
+        font-size: 30px;
+    }
+
+    .remember-line {
+
+        /* Permet aux éléments de passer à la ligne si nécessaire */
+        flex-wrap: wrap;
+    }
+}
